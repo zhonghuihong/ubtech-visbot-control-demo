@@ -1,0 +1,82 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    tools:context=".MainActivity">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:gravity="center">
+
+        <Button
+            android:id="@+id/move_forward"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="前进" />
+
+        <Button
+            android:id="@+id/move_backward"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="后退" />
+
+        <Button
+            android:id="@+id/turn_left"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="左转" />
+
+        <Button
+            android:id="@+id/turn_right"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="右转" />
+    </LinearLayout>
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:gravity="center"
+        android:paddingTop="8dp">
+
+        <EditText
+            android:id="@+id/head_angle"
+            android:layout_width="120dp"
+            android:layout_height="wrap_content"
+            android:hint="角度(°)"
+            android:inputType="numberDecimal|numberSigned"
+            android:singleLine="true"
+            android:text="0" />
+
+        <Button
+            android:id="@+id/set_head_angle"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="设置头部角度" />
+    </LinearLayout>
+
+    <Button
+        android:id="@+id/open_system_settings"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_gravity="center"
+        android:text="打开系统设置" />
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:gravity="center">
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="小方头小车车\n欢迎在b站关注zhonghuihong"></TextView>
+    </LinearLayout>
+
+
+</LinearLayout>
